@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "902853987369",
+    "project_id": "messaging-backend-ff315",
+    "storage_bucket": "messaging-backend-ff315.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:902853987369:android:db3ea3995beba629aae038",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfHQPR6szuODuL9gnE3RGyKGtHR-ckHmU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
